@@ -1,0 +1,72 @@
+/* DeathChatter Application Styles */
+
+.root {
+    -fx-font-family: "Arial";
+}
+
+.lcd-display {
+    -fx-font-family: "Consolas", "Monaco", monospace;
+    -fx-effect: dropshadow(gaussian, rgba(0,255,0,0.8), 10, 0.5, 0, 0);
+}
+
+/* Ghost Button Styles */
+.ghost-start-button {
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,255,0,0.6), 15, 0.7, 0, 0);
+}
+
+.ghost-start-button:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,255,0,0.9), 25, 0.8, 0, 0);
+    -fx-opacity: 1.0;
+}
+
+.ghost-stop-button {
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(255,0,0,0.6), 15, 0.7, 0, 0);
+}
+
+.ghost-stop-button:hover {
+    -fx-effect: dropshadow(gaussian, rgba(255,0,0,0.9), 25, 0.8, 0, 0);
+    -fx-opacity: 1.0;
+}
+
+.ghost-stop-button:disabled {
+    -fx-opacity: 0.4;
+    -fx-cursor: default;
+    -fx-effect: dropshadow(gaussian, rgba(100,100,100,0.3), 5, 0.3, 0, 0);
+}
+
+.ghost-start-button:disabled {
+    -fx-opacity: 0.4;
+    -fx-cursor: default;
+    -fx-effect: dropshadow(gaussian, rgba(100,100,100,0.3), 5, 0.3, 0, 0);
+}
+
+/* Legacy button styles (keeping for compatibility) */
+.start-button {
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,170,0,0.6), 5, 0.3, 0, 2);
+}
+
+.start-button:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,204,0,0.8), 8, 0.5, 0, 3);
+}
+
+.stop-button {
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(204,0,0,0.6), 5, 0.3, 0, 2);
+}
+
+.stop-button:hover {
+    -fx-effect: dropshadow(gaussian, rgba(255,0,0,0.8), 8, 0.5, 0, 3);
+}
+
+.stop-button:disabled {
+    -fx-opacity: 0.6;
+    -fx-cursor: default;
+}
+
+.start-button:disabled {
+    -fx-opacity: 0.6;
+    -fx-cursor: default;
+}
